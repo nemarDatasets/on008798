@@ -1,0 +1,71 @@
+{
+  "version": "2.0",
+  "dataset_id": "on008798",
+  "source": "openneuro",
+  "source_id": "ds008798",
+  "title": "Disrupted functional connectivity during stroke recovery revealed via bedside optical neuroimaging dataset",
+  "authors": {
+    "Karla M. Bergonzi": {},
+    "Broc A. Burke": {},
+    "Morgan Fogarty": {},
+    "Arefeh Sherafati": {},
+    "Tracy M. Burns-Yocum": {},
+    "Silvina L. Ferradal": {},
+    "Ben Julian A. Palanca": {},
+    "Rajat Dhar": {},
+    "Gyanendra Kumar": {},
+    "Jin-Moo Lee": {},
+    "Adam T. Eggebrecht": {},
+    "Joseph P. Culver": {}
+  },
+  "license": "CC0",
+  "dataset_type": "raw",
+  "related_identifiers": [
+    {
+      "identifier": "10.18112/openneuro.ds008798.v1.0.0",
+      "identifier_type": "DOI",
+      "relation_type": "IsIdenticalTo"
+    }
+  ],
+  "pipeline_stage": "seeded",
+  "bids_version": "",
+  "recording_modality": [
+    "nirs"
+  ],
+  "datatypes": [
+    "nirs"
+  ],
+  "funding_references": [
+    {
+      "funder_name": "K01MH103594"
+    },
+    {
+      "funder_name": "R01MH122751"
+    },
+    {
+      "funder_name": "U24NS136402"
+    },
+    {
+      "funder_name": "U01EB027005"
+    },
+    {
+      "funder_name": "R01NS090874"
+    },
+    {
+      "funder_name": "R01EB03491902"
+    },
+    {
+      "funder_name": "KL2 TR000450"
+    },
+    {
+      "funder_name": "26POST1562738"
+    },
+    {
+      "funder_name": "SPIE-Franz Hillenkamp Postdoctoral Fellowship"
+    },
+    {
+      "funder_name": "International Anesthesiology Research Society"
+    }
+  ],
+  "acknowledgements": "We wish to thank the families and patients for their time and participation. \n\nThis work was supported by the National Institutes of Health (K01MH103594, R01MH122751, U24NS136402 to A.T.E; U01EB027005, R01NS090874, R01EB03491902 to J.P.C.), International Anesthesiology Research Society (IMRA to B.A.B.), KL2 TR000450 (B.J.P), SPIE-Franz Hillenkamp Postdoctoral Fellowship (M.F.), and American Heart Association (26POST1562738 to M.F.)."
+}
