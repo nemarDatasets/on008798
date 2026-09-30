@@ -2,6 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Disrupted functional connectivity during stroke recovery revealed via bedside optical neuroimaging dataset",
+  "description": "Resting-state high-density diffuse optical tomography (HD-DOT) recordings from 13 stroke patients, acquired at the bedside to examine disrupted functional connectivity during stroke recovery. Raw data are provided in SNIRF format, and preprocessed HD-DOT data are provided as NIFTI files in the derivatives folder.",
+  "methods_description": "Resting-state functional data were collected from stroke patients with a bedside high-density diffuse optical tomography (HD-DOT) system. Raw data are stored in SNIRF format, and preprocessed data are stored in NIFTI format.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -15,7 +17,14 @@
         }
       ]
     },
-    "Arefeh Sherafati": {},
+    "Arefeh Sherafati": {
+      "orcid": "0000-0003-2543-0851",
+      "affiliations": [
+        {
+          "name": "St. Jude Children’s Research Hospital"
+        }
+      ]
+    },
     "Tracy M. Burns-Yocum": {},
     "Silvina L. Ferradal": {},
     "Ben Julian A. Palanca": {},
@@ -39,6 +48,28 @@
     },
     "Joseph P. Culver": {}
   },
+  "keywords": [
+    {
+      "term": "diffuse optical tomography"
+    },
+    {
+      "term": "HD-DOT"
+    },
+    {
+      "term": "functional connectivity"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "Stroke",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
+    },
+    {
+      "term": "functional near-infrared imaging"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008798.v1.0.0",
@@ -104,14 +135,18 @@
     {
       "funder_name": "American Heart Association",
       "award_number": "26POST1562738"
+    },
+    {
+      "funder_name": "SPIE",
+      "award_title": "Franz Hillenkamp Postdoctoral Fellowship"
     }
   ],
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "36 B (1 files)"
+    "15.15 GB (109 files)"
   ],
   "formats": [
     ".json",
@@ -119,30 +154,6 @@
     ".nii",
     ".snirf",
     ".tsv"
-  ],
-  "description": "This dataset comprises resting-state functional connectivity data acquired at bedside from 13 stroke patients using high-density diffuse optical tomography (HD-DOT). Raw optical data are provided in SNIRF format, with preprocessed derivatives in NIFTI format. The dataset supports investigation of disrupted functional connectivity patterns during stroke recovery using portable optical neuroimaging.",
-  "methods_description": "Resting-state functional connectivity data were collected using a bedside high-density diffuse optical tomography (HD-DOT) system in stroke patients. Raw data are stored in SNIRF format, and preprocessed derivatives are provided in NIFTI format.",
-  "keywords": [
-    {
-      "term": "Stroke",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
-    },
-    {
-      "term": "diffuse optical tomography"
-    },
-    {
-      "term": "functional connectivity"
-    },
-    {
-      "term": "resting-state"
-    },
-    {
-      "term": "bedside neuroimaging"
-    },
-    {
-      "term": "optical imaging"
-    }
   ],
   "source_hash": "5973337e1607591c3443f8228e7f0966f49941e0e4d08f5f188752c694f61a4d"
 }
