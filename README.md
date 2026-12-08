@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.on008798-blue)](https://doi.org/10.82901/nemar.on008798)
+
 This dataset consists of resting-state data from 13 stroke patients using a bedside high-density diffuse optical tomography (HD-DOT) imaging system. HD-DOT data are in SNIRF format.
 
 Preprocessed HD-DOT data are in the /derivatives folder in NIFTI format.
