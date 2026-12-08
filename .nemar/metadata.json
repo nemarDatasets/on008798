@@ -1,159 +1,71 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "dataset_id": "on008798",
+  "source": "openneuro",
+  "source_id": "ds008798",
   "title": "Disrupted functional connectivity during stroke recovery revealed via bedside optical neuroimaging dataset",
-  "description": "Resting-state high-density diffuse optical tomography (HD-DOT) recordings from 13 stroke patients, acquired at the bedside to examine disrupted functional connectivity during stroke recovery. Raw data are provided in SNIRF format, and preprocessed HD-DOT data are provided as NIFTI files in the derivatives folder.",
-  "methods_description": "Resting-state functional data were collected from stroke patients with a bedside high-density diffuse optical tomography (HD-DOT) system. Raw data are stored in SNIRF format, and preprocessed data are stored in NIFTI format.",
-  "license": "CC0",
-  "dataset_type": "raw",
   "authors": {
     "Karla M. Bergonzi": {},
     "Broc A. Burke": {},
-    "Morgan Fogarty": {
-      "orcid": "0000-0003-1334-1923",
-      "affiliations": [
-        {
-          "name": "Washington University School of Medicine, Mallinckrodt Institute of Radiology, St. Louis, Missouri, United States"
-        }
-      ]
-    },
-    "Arefeh Sherafati": {
-      "orcid": "0000-0003-2543-0851",
-      "affiliations": [
-        {
-          "name": "St. Jude Children’s Research Hospital"
-        }
-      ]
-    },
+    "Morgan Fogarty": {},
+    "Arefeh Sherafati": {},
     "Tracy M. Burns-Yocum": {},
     "Silvina L. Ferradal": {},
     "Ben Julian A. Palanca": {},
     "Rajat Dhar": {},
     "Gyanendra Kumar": {},
-    "Jin-Moo Lee": {
-      "orcid": "0000-0002-3979-0906",
-      "affiliations": [
-        {
-          "name": "Washington University School of Medicine, Mallinckrodt Institute of Radiology, St. Louis, Missouri, United States"
-        }
-      ]
-    },
-    "Adam T. Eggebrecht": {
-      "orcid": "0000-0002-6320-2676",
-      "affiliations": [
-        {
-          "name": "Washington University School of Medicine, Mallinckrodt Institute of Radiology, St. Louis, Missouri, United States"
-        }
-      ]
-    },
+    "Jin-Moo Lee": {},
+    "Adam T. Eggebrecht": {},
     "Joseph P. Culver": {}
   },
-  "keywords": [
-    {
-      "term": "diffuse optical tomography"
-    },
-    {
-      "term": "HD-DOT"
-    },
-    {
-      "term": "functional connectivity"
-    },
-    {
-      "term": "resting state"
-    },
-    {
-      "term": "Stroke",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D020521"
-    },
-    {
-      "term": "functional near-infrared imaging"
-    }
-  ],
+  "license": "CC0",
+  "dataset_type": "raw",
   "related_identifiers": [
     {
-      "identifier": "10.18112/openneuro.ds008798.v1.0.0",
+      "identifier": "10.18112/openneuro.ds008798.v2.1.0",
       "identifier_type": "DOI",
       "relation_type": "IsIdenticalTo"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/on008798",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/on008798",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.1117/1.NPh.13.3.035002",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.21203/rs.3.rs-107369/v1",
-      "identifier_type": "DOI",
-      "relation_type": "References"
     }
   ],
+  "pipeline_stage": "seeded",
+  "bids_version": "",
+  "recording_modality": [
+    "nirs"
+  ],
+  "datatypes": [
+    "nirs"
+  ],
   "funding_references": [
+    {
+      "funder_name": "K01MH103594"
+    },
+    {
+      "funder_name": "R01MH122751"
+    },
+    {
+      "funder_name": "U24NS136402"
+    },
+    {
+      "funder_name": "U01EB027005"
+    },
+    {
+      "funder_name": "R01NS090874"
+    },
+    {
+      "funder_name": "R01EB03491902"
+    },
+    {
+      "funder_name": "KL2 TR000450"
+    },
+    {
+      "funder_name": "26POST1562738"
+    },
     {
       "funder_name": "SPIE-Franz Hillenkamp Postdoctoral Fellowship"
     },
     {
       "funder_name": "International Anesthesiology Research Society"
-    },
-    {
-      "funder_name": "National Institutes of Health",
-      "award_number": "K01MH103594"
-    },
-    {
-      "funder_name": "National Institutes of Health",
-      "award_number": "R01MH122751"
-    },
-    {
-      "funder_name": "National Institutes of Health",
-      "award_number": "U24NS136402"
-    },
-    {
-      "funder_name": "National Institutes of Health",
-      "award_number": "U01EB027005"
-    },
-    {
-      "funder_name": "National Institutes of Health",
-      "award_number": "R01NS090874"
-    },
-    {
-      "funder_name": "National Institutes of Health",
-      "award_number": "R01EB03491902"
-    },
-    {
-      "funder_name": "National Institutes of Health",
-      "award_number": "KL2 TR000450"
-    },
-    {
-      "funder_name": "American Heart Association",
-      "award_number": "26POST1562738"
-    },
-    {
-      "funder_name": "SPIE",
-      "award_title": "Franz Hillenkamp Postdoctoral Fellowship"
     }
   ],
-  "resource_type_specific": "fNIRS Dataset",
-  "modalities": [
-    "nirs"
-  ],
-  "sizes": [
-    "15.15 GB (109 files)"
-  ],
-  "formats": [
-    ".json",
-    ".md",
-    ".nii",
-    ".snirf",
-    ".tsv"
-  ],
-  "source_hash": "5973337e1607591c3443f8228e7f0966f49941e0e4d08f5f188752c694f61a4d"
+  "acknowledgements": "We wish to thank the families and patients for their time and participation. \n\nThis work was supported by the National Institutes of Health (K01MH103594, R01MH122751, U24NS136402 to A.T.E; U01EB027005, R01NS090874, R01EB03491902 to J.P.C.), International Anesthesiology Research Society (IMRA to B.A.B.), KL2 TR000450 (B.J.P), SPIE-Franz Hillenkamp Postdoctoral Fellowship (M.F.), and American Heart Association (26POST1562738 to M.F.)."
 }
